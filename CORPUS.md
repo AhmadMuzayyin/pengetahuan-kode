@@ -71,9 +71,27 @@ berkas di folder ini langsung berlaku tanpa pemasangan ulang:
     clean-code  js-ts  konfigurasi-git  pengetahuan-terbukti
 
 Hook `SessionStart` di `~/.claude/settings.json` menjalankan
-`hooks/suntik-learned.sh`, yang menyuntikkan indeks `learned/` di awal tiap
-sesi. Tanpa hook ini, skill `pengetahuan-terbukti` bergantung pada pemicu
+`hooks/suntik-learned.py`, yang menyuntikkan indeks `learned/` di awal tiap
+sesi.
+
+Versi pertama hook ini adalah skrip sh yang mencetak teks biasa ke stdout, dan
+TIDAK bekerja. SessionStart hanya menyuntikkan konteks bila hook mengeluarkan
+JSON berisi `hookSpecificOutput.hookEventName` dan
+`hookSpecificOutput.additionalContext`; stdout biasa hanya tampil di transkrip. Tanpa hook ini, skill `pengetahuan-terbukti` bergantung pada pemicu
 deskripsi yang lemah justru saat paling dibutuhkan.
 
 Salinan `settings.json` sebelum hook ditambahkan ada di
 `~/.claude/backups/memory-cleanup-20261208/settings.json.sebelum-hook`.
+
+## Pola desain: terpasang (2026-12-08)
+
+Repo `PatternsDev/skills` di-clone ke `~/Documents/patterns-dev-skills`, dan
+sepuluh skill pola desainnya disambungkan ke `~/.claude/skills/` sebagai
+symlink. Memperbaruinya cukup `git -C ~/Documents/patterns-dev-skills pull`.
+
+Terpasang: singleton, observer, proxy, module, factory, mediator, command,
+mixin, prototype, flyweight — semuanya `license: MIT` di frontmatter, diperiksa
+satu per satu sebelum dipasang.
+
+Ongkos deskripsi skill setelah pemasangan: 15 skill, 3.711 karakter
+(~927 token per sesi).
