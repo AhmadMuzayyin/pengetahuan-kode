@@ -32,3 +32,6 @@ Tambahan sumber dipakai (2026-12-08):
 - Conventional Commits 1.0.0 (conventionalcommits.org) — konfigurasi-git, selesai.
 - refactoring.guru katalog design pattern — hanya nama dan klasifikasi 22 pola
   GoF (istilah publik); prosanya tidak open, jadi tidak dikutip.
+
+Skill pengetahuan-terbukti tidak memakai sumber luar. Isi awal learned/ berasal
+dari audit memori 2026-12-08, digeneralisasi dari tiga memori proyek mesem.
