@@ -62,3 +62,18 @@ prototype-pattern, flyweight-pattern
 Pemasangan per nama:
 
     npx skills add PatternsDev/skills --skill <nama>
+
+## Pemasangan (2026-12-08)
+
+Empat skill disambungkan ke `~/.claude/skills/` sebagai symlink, jadi mengedit
+berkas di folder ini langsung berlaku tanpa pemasangan ulang:
+
+    clean-code  js-ts  konfigurasi-git  pengetahuan-terbukti
+
+Hook `SessionStart` di `~/.claude/settings.json` menjalankan
+`hooks/suntik-learned.sh`, yang menyuntikkan indeks `learned/` di awal tiap
+sesi. Tanpa hook ini, skill `pengetahuan-terbukti` bergantung pada pemicu
+deskripsi yang lemah justru saat paling dibutuhkan.
+
+Salinan `settings.json` sebelum hook ditambahkan ada di
+`~/.claude/backups/memory-cleanup-20261208/settings.json.sebelum-hook`.
