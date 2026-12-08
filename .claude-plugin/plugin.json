@@ -1,0 +1,6 @@
+{
+  "name": "pengetahuan-kode",
+  "version": "0.1.0",
+  "description": "Aturan pemrograman hasil distilasi sumber tepercaya, plus catatan teknik yang sudah terbukti benar, supaya Claude tidak menebak ulang tiap sesi.",
+  "author": { "name": "dev" }
+}
