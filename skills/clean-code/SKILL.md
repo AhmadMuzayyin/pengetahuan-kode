@@ -159,3 +159,13 @@ Dua prinsip yang menyertai urutan itu:
 - `references/fungsi.md` — ukuran, argumen, efek samping, dengan contoh
 - `references/solid.md` — SOLID, termasuk bagian yang lemah di JavaScript
 - `references/smells.md` — katalog code smell dan tindakannya
+
+## Lihat juga
+
+Skill lain yang terpasang, dirujuk lewat nama (jangan lewat path — path
+instalasinya mengandung nomor versi dan pecah saat plugin update):
+
+- `mattpocock-skills:code-review` — prosedur meninjau perubahan sejak satu titik
+- `mattpocock-skills:codebase-design` — desain modul, satu tingkat di atas
+  aturan baris dan fungsi di sini
+- `mattpocock-skills:tdd` — kalau perubahannya butuh tes lebih dulu

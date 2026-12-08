@@ -3,6 +3,7 @@ name: verifikasi-rewrite-dengan-harness
 ringkas: Buktikan rewrite setara dengan menjalankan implementasi lama dan baru berdampingan di atas DB kembar, lalu bandingkan respons dan snapshot DB
 tanggal: 2026-11-14
 asal: port backend Flask ke Node
+dipakai:
 ---
 
 ## Teknik

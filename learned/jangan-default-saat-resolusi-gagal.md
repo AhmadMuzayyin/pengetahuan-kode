@@ -3,6 +3,7 @@ name: jangan-default-saat-resolusi-gagal
 ringkas: Kalau resolusi sasaran gagal, laporkan sebagai error yang terlihat — jangan jatuh ke nilai default
 tanggal: 2026-12-05
 asal: perintah isolir terkirim ke perangkat pusat alih-alih perangkat pemilik
+dipakai:
 ---
 
 ## Teknik

@@ -172,3 +172,15 @@ Empat aturan dari panduan Airbnb yang tidak saya pakai, beserta alasannya.
 - `references/async.md` — pola async, error, paralel vs berurutan
 - `references/modul.md` — ekspor, impor, batas modul
 - `references/desain-tipe.md` — bentuk tipe, union diskriminan, strict, generic
+
+## Lihat juga
+
+Dirujuk lewat nama, bukan path:
+
+- `mattpocock-skills:domain-modeling` — menamai konsep domain sebelum memilih
+  bentuk tipenya
+- `mattpocock-skills:tdd` — alur merah-hijau-refactor
+- 10 skill pola desain JavaScript patterns.dev: `singleton-pattern`,
+  `observer-pattern`, `module-pattern`, `factory-pattern`, `proxy-pattern`,
+  `mediator-pattern`, `command-pattern`, `mixin-pattern`,
+  `prototype-pattern`, `flyweight-pattern`

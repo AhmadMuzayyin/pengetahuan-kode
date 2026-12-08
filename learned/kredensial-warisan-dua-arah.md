@@ -3,6 +3,7 @@ name: kredensial-warisan-dua-arah
 ringkas: Format kredensial atau token warisan yang ditulis ulang di bahasa lain harus diuji bolak-balik terhadap implementasi aslinya
 tanggal: 2026-11-14
 asal: hash password werkzeug diimplementasikan ulang di Node
+dipakai:
 ---
 
 ## Teknik

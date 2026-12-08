@@ -120,3 +120,25 @@ bagian "batas" — jangan buat berkas baru yang membantahnya.
 ## Indeks
 
 `learned/README.md` — satu baris per teknik. Inilah yang dibaca lebih dulu.
+
+## Mencatat pemakaian
+
+Tiap berkas punya baris `dipakai:` di frontmatter. Setelah sebuah teknik
+dipakai, jalankan:
+
+```
+~/Documents/pengetahuan-kode/hooks/catat-pemakaian.py <slug>
+```
+
+Idempoten per hari, dan menolak slug yang tidak ada. Gunanya: setelah beberapa
+bulan, teknik yang `dipakai:`-nya masih kosong adalah kandidat hapus — indeks
+yang disuntikkan tiap sesi harus tetap pendek.
+
+## Momen yang paling sering terlewat
+
+Dua skill terpasang yang berakhir tepat di titik sebuah teknik terbukti:
+
+- `mattpocock-skills:retro` — retrospektif akhir sesi. Pemicu terbaik untuk
+  menulis catatan baru, karena buktinya masih segar.
+- `mattpocock-skills:diagnosing-bugs` — berakhir dengan akar masalah yang sudah
+  terbukti, bukan dugaan. Itu definisi kandidat catatan.
