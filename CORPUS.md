@@ -13,7 +13,7 @@ yang didistilasi.
 | TypeScript Handbook (typescriptlang.org/docs/handbook/intro) | Microsoft | js-ts | belum — opsi tsconfig sudah tercakup lewat Google TS Style Guide |
 | Google TypeScript Style Guide (google.github.io/styleguide/tsguide.html) | Google | js-ts | selesai 2026-12-08 |
 | Airbnb JavaScript Style Guide (github.com/airbnb/javascript) | MIT | js-ts | selesai 2026-12-08 — aturan format (±40% isinya) sengaja dilewati, diserahkan ke Prettier/ESLint |
-| Learning Patterns (patterns.dev/book) | gratis resmi, CC BY-NC 4.0 | pola-desain | TERHALANG 2026-12-08 — host patterns.dev tidak bisa diresolusi dari jaringan ini (DNS ENOTFOUND), lewat curl maupun WebFetch. Perlu PDF-nya diunduh manual |
+| Learning Patterns (patterns.dev) | konten resminya kini terbit sebagai skill, MIT | — | TIDAK DIDISTILASI 2026-12-08 — digantikan skill resmi dari PatternsDev/skills; lihat bagian "Pola desain" di bawah |
 | The Twelve-Factor App (12factor.net) | — | konfigurasi-git | selesai 2026-12-08 — 12 halaman faktor diambil langsung |
 | Pro Git ed. 2 (git-scm.com/book/en/v2) | CC BY-NC-SA 3.0 | konfigurasi-git | sebagian 2026-12-08 — aturan emas rebase diambil dari sumber asc; sisanya buku rujukan mekanis, bukan sumber aturan |
 
@@ -35,3 +35,30 @@ Tambahan sumber dipakai (2026-12-08):
 
 Skill pengetahuan-terbukti tidak memakai sumber luar. Isi awal learned/ berasal
 dari audit memori 2026-12-08, digeneralisasi dari tiga memori proyek mesem.
+
+## Pola desain: dipasang, tidak didistilasi
+
+Keputusan 2026-12-08: skill `pola-desain` DIHAPUS dari plugin ini, dan katalog
+pola diambil dari skill resmi patterns.dev di `github.com/PatternsDev/skills`
+(58 skill, tiap berkas mendeklarasikan `license: MIT` di frontmatter-nya;
+repo-nya sendiri tidak memuat berkas LICENSE).
+
+Alasan tidak didistilasi ulang:
+- Tiap skill di sana sudah punya bagian "When NOT to Use" dan "Tradeoffs" —
+  persis lapisan yang hendak ditambahkan di sini.
+- Frontmatter-nya memakai `paths:` (`**/*.ts`, `**/*.tsx`), jadi terpicu per
+  jenis berkas dan tidak membebani tiap sesi.
+- Repo itu diperbarui aktif, sehingga distilasi di sini akan basi.
+- Penjaga over-engineering sudah ada di `skills/clean-code/SKILL.md` bagian
+  "Over-engineering" dan `skills/clean-code/references/solid.md`.
+
+Sepuluh skill yang relevan untuk stack ini (Node/TypeScript, SvelteKit,
+Flutter) — 29 skill React dan Vue serta 19 skill web-performance tidak dipasang:
+
+singleton-pattern, observer-pattern, proxy-pattern, module-pattern,
+factory-pattern, mediator-pattern, command-pattern, mixin-pattern,
+prototype-pattern, flyweight-pattern
+
+Pemasangan per nama:
+
+    npx skills add PatternsDev/skills --skill <nama>
